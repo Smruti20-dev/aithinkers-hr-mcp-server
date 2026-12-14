@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "aithinkers-hr": {
+      "command": "E:\\mhrms\\pulse-AI\\venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "pulse_ai.main"
+      ],
+      "env": {
+        "PYTHONPATH": "E:\\mhrms\\pulse-AI\\backend\\src",
+        "AITHINKERS_API_BASE_URL": "http://127.0.0.1:4000/api",
+        "AITHINKERS_AUTH_TOKEN": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjgxODA1ZTc2ZmQ1ZmEyZmQ5MWMyYmIzOWU0YjdlZjA1NDY5YmRkY2UiLCJ0eXAiOiJKV1QifQ.eyJuYW1lIjoiU21ydXRpIFJla2hhIERhcyIsInBpY3R1cmUiOiJodHRwczovL2xoMy5nb29nbGV1c2VyY29udGVudC5jb20vYS9BQ2c4b2NMdkpTQmJ4REE2TU5YTUlRRzk4Q1ZVeWM5TzhjTVpWbEplZGs4aDdZUjh0VVRFRUE9czk2LWMiLCJpc3MiOiJodHRwczovL3NlY3VyZXRva2VuLmdvb2dsZS5jb20vYWlwb3J0YWwiLCJhdWQiOiJhaXBvcnRhbCIsImF1dGhfdGltZSI6MTc5NzIzODk5MSwidXNlcl9pZCI6Ik9wYlJIT01HeEtlZU5mSTNVWmRqTlZGSUpNUDIiLCJzdWIiOiJPcGJSSE9NR3hLZWVOZkkzVVpkak5WRklKTVAyIiwiaWF0IjoxNzk3MjM4OTkxLCJleHAiOjE3OTcyNDI1OTEsImVtYWlsIjoic21ydXRpLnJla2hhQGFpdGhpbmtlcnMuY29tIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsImZpcmViYXNlIjp7ImlkZW50aXRpZXMiOnsiZ29vZ2xlLmNvbSI6WyIxMDY0MDk1NTU2MDA0NjAyMTM2NTUiXSwiZW1haWwiOlsic21ydXRpLnJla2hhQGFpdGhpbmtlcnMuY29tIl19LCJzaWduX2luX3Byb3ZpZGVyIjoiZ29vZ2xlLmNvbSJ9fQ.kJPETF3zoRiv9LT1zQYfjvFW5MiQhBbwWwgX2awevDyq6ceYNt6fMXpaJ68nOePQxw4TYxgPU1rUOANGrVKa7OQSvqvzrV6Ek3qK5n1mS4olL-bhmnkgLJVt_sQud05kY_9955utZOpQXUMklGdho9ep02dz3vbxm4m1vRWvRF1YRjllwbFM45E8P9k3mtJ-p1U-tC28aPFDSbV9kGtdHYAviCovI5xiS4PNQ60Pg4qzhW3ie9KNBJkn35YxoGPyKpXOZq5-Gy0ojxw6WzeFtU9RUOeFtWb1_JSYYp9l8Da6Wxxxw1TKtUqoHjh5_rmRzeHzYrYJQhtJ6_yPAN-2fw"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "aithinkers-hr": {
+      "command": "E:\\mhrms\\pulse-AI\\venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "pulse_ai.main"
+      ],
+      "env": {
+        "PYTHONPATH": "E:\\mhrms\\pulse-AI\\backend\\src",
+        "AITHINKERS_API_BASE_URL": "http://127.0.0.1:4000/api",
+        "AITHINKERS_AUTH_TOKEN": "PASTE_YOUR_FIREBASE_BEARER_TOKEN_HERE"
+      }
+    }
+  }
+}

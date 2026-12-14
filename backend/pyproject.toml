@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pulse-ai"
+version = "0.2.0"
+description = "AiThinkers HR Assistant MCP Server bridging Kept and Claude Desktop to aithinkers-api."
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=2.0.0",
+    "httpx>=0.27.0",
+    "python-dotenv>=1.0.1",
+]
+
+[project.scripts]
+pulse-ai = "pulse_ai.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
