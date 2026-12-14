@@ -137,3 +137,7 @@ E:\mhrms\pulse-AI\venv\Scripts\python.exe -m unittest discover -s backend/tests 
 ```
 
 The PowerShell command above can also be used for a local startup smoke test.
+
+## Demo Video
+
+[▶ Watch MCP Server Demo](https://www.loom.com/share/509c65aacffc4a75b7f3dab0d4b5ba79)
